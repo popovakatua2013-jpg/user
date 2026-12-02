@@ -1,0 +1,21 @@
+{
+  "devDependencies": {
+    "@babel/cli": "^8.1.4",
+    "@babel/core": "^8.1.4",
+    "@babel/preset-env": "^8.1.4",
+    "eslint": "^8.57.1",
+    "jest": "^30.5.2"
+  },
+  "dependencies": {
+    "core-js": "^3.51.0"
+  },
+  "scripts": {
+    "test": "jest --coverage",
+    "lint": "eslint src __tests__"
+  },
+  "jest": {
+    "coveragePathIgnorePatterns": [
+      "src/http.js"
+    ]
+  }
+}
